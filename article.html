@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Article - News Buzz</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>📰 News Buzz</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="admin/dashboard.html">Admin</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Article content will be loaded here dynamically -->
+    </main>
+
+    <div class="container">
+        <section class="comments-section">
+            <h3>Comments</h3>
+            <div id="commentsAuthSection">
+                <!-- This will be replaced with either the comment form or login message -->
+            </div>
+            <div id="commentsContainer" class="comments-container">
+                <!-- Comments will be loaded here dynamically -->
+            </div>
+        </section>
+    </div>
+
+    <!-- Login/Signup Modal -->
+    <div id="authModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="auth-container">
+                <div class="auth-tabs">
+                    <button class="tab-btn active" data-tab="login">Login</button>
+                    <button class="tab-btn" data-tab="signup">Sign Up</button>
+                </div>
+                
+                <div id="loginTab" class="tab-content active">
+                    <h3>Login to Comment</h3>
+                    <form id="loginForm">
+                        <div class="form-group">
+                            <input type="text" id="loginUsername" placeholder="Username" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="password" id="loginPassword" placeholder="Password" required>
+                        </div>
+                        <button type="submit" class="submit-btn">Login</button>
+                    </form>
+                </div>
+                
+                <div id="signupTab" class="tab-content">
+                    <h3>Sign Up to Comment</h3>
+                    <form id="signupForm">
+                        <div class="form-group">
+                            <input type="text" id="signupUsername" placeholder="Username" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="password" id="signupPassword" placeholder="Password" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="password" id="signupConfirmPassword" placeholder="Confirm Password" required>
+                        </div>
+                        <button type="submit" class="submit-btn">Sign Up</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer style="text-align: center; padding: 20px; background-color: #1e3c72; color: white; margin-top: 30px;">
+        <p>&copy; 2025 News Buzz. All rights reserved. Developed by codearcade20.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

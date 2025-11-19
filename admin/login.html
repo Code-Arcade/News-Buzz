@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login - News Buzz</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>📰 Admin Login</h1>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="login-container">
+            <h2>Admin Access</h2>
+            <form class="login-form" id="loginForm">
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" required placeholder="Enter username">
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" required placeholder="Enter password">
+                </div>
+                <button type="submit" class="login-btn-main">Login</button>
+            </form>
+            <div id="errorMessage" style="color: red; margin-top: 15px; text-align: center;"></div>
+        </div>
+    </main>
+
+    <footer style="text-align: center; padding: 20px; background-color: #1e3c72; color: white; margin-top: 30px;">
+        <p>&copy; 2025 News Buzz. All rights reserved. Developed by codearcade20.</p>
+    </footer>
+
+    <script src="login.js"></script>
+</body>
+</html>

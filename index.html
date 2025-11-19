@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News Buzz</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>📰 News Buzz</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="admin/dashboard.html">Admin</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="search-section">
+            <input type="text" id="searchInput" placeholder="Search articles...">
+            <select id="categoryFilter">
+                <option value="">All Categories</option>
+                <option value="Technology">Technology</option>
+                <option value="Sports">Sports</option>
+                <option value="Entertainment">Entertainment</option>
+                <option value="Health">Health</option>
+                <option value="Business">Business</option>
+            </select>
+        </section>
+
+        <section class="articles-container" id="articlesContainer">
+            <!-- Articles will be loaded here dynamically -->
+        </section>
+    </main>
+
+    <footer style="text-align: center; padding: 20px; background-color: #1e3c72; color: white; margin-top: 30px;">
+        <p>&copy; 2025 News Buzz. All rights reserved. Developed by codearcade20.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
